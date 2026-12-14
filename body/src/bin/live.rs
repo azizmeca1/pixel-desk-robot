@@ -31,7 +31,7 @@ fn main() -> Result<(), Box<dyn Error>> {
 
     // --- Serveur web ---
     let serveur = TcpListener::bind("0.0.0.0:8080")?;
-    println!("Ouvre http://10.227.83.118:8080 dans le navigateur du PC");
+    println!("Ouvre http://<adresse-du-pi>:8080 dans le navigateur du PC");
 
     for connexion in serveur.incoming() {
         let mut client = connexion?;

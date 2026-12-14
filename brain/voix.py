@@ -5,7 +5,7 @@ import numpy as np
 import sounddevice as sd
 from piper_tts import PiperVoice
 
-FICHIER_VOIX = Path(__file__).parent / "en_US-lessac-medium.onnx"
+FICHIER_VOIX = Path(__file__).parent / "en_GB-alan-medium.onnx"
 
 _voix: PiperVoice | None = None   # chargée une seule fois, au premier appel
 

@@ -122,8 +122,8 @@ fn main() -> Result<(), Box<dyn Error>> {
     // --- Serveur web (dans son propre thread) ---
     let partage: Etagere = Arc::new(Mutex::new(Partage::default()));
     serveur::lancer("0.0.0.0:8080", Arc::clone(&partage))?;
-    println!("Flux vidéo      : http://10.227.83.118:8080/stream");
-    println!("Photo pour l'IA : http://10.227.83.118:8080/photo");
+    println!("Flux vidéo      : http://<adresse-du-pi>:8080/stream");
+    println!("Photo pour l'IA : http://<adresse-du-pi>:8080/photo");
 
     // --- Caméra : démarrée une seule fois, tourne en permanence ---
     let mut camera = Command::new("rpicam-vid")

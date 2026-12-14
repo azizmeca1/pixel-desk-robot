@@ -61,8 +61,6 @@ def ecouter(
         while True:
             bloc = blocs.get()
             proba = _vad(torch.from_numpy(bloc), FR).item()
-            
-            
 
             if not parle:
                 avant.append(bloc)

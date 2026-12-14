@@ -3,7 +3,6 @@ import io
 import re
 import time
 import urllib.request
-from pathlib import Path
 
 from PIL import Image
 
@@ -11,11 +10,10 @@ import corps
 import oreilles
 import voix
 import yeux_ia
+from config import URL_PHOTO
 from reponses import contient, reponse_ecrite
 
-PHOTO_TEST = Path(__file__).parent / "test.jpeg"   # seulement pour la chauffe au démarrage
 CHAMP_CAMERA = 62.0       # degrés, Pi Camera v2
-URL_PHOTO = "http://10.227.83.118:8080/photo"
 SENS = -1.0               # même valeur que dans suivi.rs
 VITESSE_SERVO = 20.0      # °/s (PAS_MAX = 1° par image × 20 images/s dans suivi.rs)
 TOLERANCE_CENTRE = 0.06   # écart au centre accepté après le mouvement (6 % de l'image)
@@ -112,7 +110,7 @@ def traiter(commande: str) -> str:
 
 def main() -> None:
     print("Chargement des modèles...")
-    yeux_ia.decrire(Image.open(PHOTO_TEST).convert("RGB"))   # charge et « chauffe » Moondream
+    yeux_ia.decrire(Image.new("RGB", (640, 480)))   # charge et « chauffe » Moondream (image vide)
     corps.etat("repos")
     voix.parler("Hello, I'm Pixel. I'm ready.")
 

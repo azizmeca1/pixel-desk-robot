@@ -63,7 +63,7 @@ def localiser(image: Image.Image, nom: str) -> Objet | None:
 
 if __name__ == "__main__":
     import sys
-    chemin = sys.argv[1] if len(sys.argv) > 1 else "test.jpg"
+    chemin = sys.argv[1] if len(sys.argv) > 1 else "test.jpeg"
     nom = sys.argv[2] if len(sys.argv) > 2 else "cup"
     image = Image.open(chemin).convert("RGB")
     print("[DECRIRE]  ", decrire(image))

@@ -1,8 +1,7 @@
 """Link to Pixel's body (Raspberry Pi) through MQTT."""
 import paho.mqtt.client as mqtt
 
-BROKER = "10.227.83.118"   # Mosquitto tourne sur le Pi
-PORT = 1883
+from config import MQTT_PORT, PI_HOST
 
 _client: mqtt.Client | None = None
 
@@ -12,7 +11,7 @@ def _connecter() -> mqtt.Client:
     global _client
     if _client is None:
         _client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="pixel-cerveau")
-        _client.connect(BROKER, PORT, keepalive=30)
+        _client.connect(PI_HOST, MQTT_PORT, keepalive=30)
         _client.loop_start()
     return _client
 
