@@ -1,8 +1,8 @@
-# Pixel — the body 🤖
+# Pixel — the body 
 
 Embedded side of **Pixel**, a desk robot written in **Rust** on a Raspberry Pi 4.
 The AI brain (voice + vision, Python on PC) is here:
-👉 [pixel-robot-brain](https://github.com/azizmeca1/pixel-robot-brain)
+ [pixel-robot-brain](https://github.com/azizmeca1/pixel-robot-brain)
 
 ## Architecture
 
