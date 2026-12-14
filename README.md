@@ -1,4 +1,4 @@
-# Pixel — an AI desk robot 🤖🧠
+# Pixel — an AI desk robot 
 
 **Pixel** is a desk robot with animated OLED eyes and a camera on a servo.
 It follows your face, understands voice commands, describes what it sees
