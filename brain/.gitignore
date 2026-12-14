@@ -1,0 +1,17 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Modèles (à télécharger, voir README)
+moondream2/
+*.onnx
+*.onnx.json
+
+# Images de test et résultats
+*.jpg
+*.jpeg
+*.png
+
+# Divers
+.vscode/ 

@@ -1,0 +1,10 @@
+# Compilation Rust
+target/
+
+# Modèles (à télécharger, voir README)
+models/
+*.onnx
+
+# Divers
+*.jpg
+.vscode/

@@ -1,0 +1,12 @@
+torch
+transformers>=4.51,<5
+accelerate
+pillow
+numpy
+einops
+pyvips==2.2.3
+pyvips-binary==8.16.0
+sounddevice
+silero-vad
+piper-tts
+paho-mqtt

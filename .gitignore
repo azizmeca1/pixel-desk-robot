@@ -1,0 +1,19 @@
+# Rust
+body/target/
+body/models/
+
+# Python
+brain/venv/
+brain/moondream2/
+__pycache__/
+*.pyc
+
+# Modèles et images
+*.onnx
+*.onnx.json
+*.jpg
+*.jpeg
+*.png
+
+# Divers
+.vscode/
