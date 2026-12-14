@@ -1,8 +1,8 @@
-# Pixel — the brain 🧠
+# Pixel — the brain 
 
 Voice + vision AI for **Pixel**, a desk robot with OLED eyes and a camera on a servo.
 This repository runs on the **PC** (GPU). The robot body (Raspberry Pi, Rust) is here:
-👉 [pixel-robot-body](https://github.com/azizmeca1/pixel-robot-body)
+ [pixel-robot-body](https://github.com/azizmeca1/pixel-robot-body)
 
 ## Architecture
 
